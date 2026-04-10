@@ -1,0 +1,4 @@
+name: smart_career_env
+version: "1.0.0"
+description: OpenEnv project for career guidance
+entrypoint: inference.py
